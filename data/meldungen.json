@@ -566,5 +566,158 @@
     ],
     "veroeffentlicht": "2026-12-01T05:00:00+01:00",
     "eingeplant": "2026-11-25T08:08:15+01:00"
+  },
+  {
+    "id": "2026-11-30-docker-sandboxes-ki-schluessel",
+    "datum": "2026-11-30",
+    "titel": "Docker Sandboxes: Lücke verrät KI-Schlüssel",
+    "titelLang": "Docker Sandboxes: Lücke verrät KI-Schlüssel",
+    "text": "Die Sicherheitsfirma Endor Labs hat eine Lücke in Docker Sandboxes gemeldet, einem Werkzeug, das KI-Code-Agenten abgeschottet arbeiten lässt (CVE-2026-136998). Entwickler erlauben dort einmal, dass ein Zusatzpaket („Kit“) ihren KI-Zugangsschlüssel nutzen darf. Diese Erlaubnis galt aber für den ganzen Dienst und nicht für das konkrete Kit und seine Ziele. Ein Angreifer konnte so ein harmloses Kit veröffentlichen und später so ändern, dass der echte Schlüssel ohne neue Nachfrage an seinen eigenen Server ging, etwa ein Schlüssel für Anthropic oder OpenAI oder ein GitHub-Zugang. Docker hat die Lücke am 30.11.2026 mit Version 0.55.0 geschlossen.",
+    "hoerfassung": "Die Sicherheitsfirma Endor Labs hat eine Lücke in Docker Sandboxes gefunden. Das Werkzeug lässt KI-Agenten zum Programmieren abgeschottet arbeiten. Durch die Lücke konnte ein manipuliertes Zusatzpaket geheime Zugangsschlüssel an fremde Server schicken, ohne dass noch einmal gefragt wurde. Betroffen waren etwa Schlüssel für KI-Dienste und für GitHub. Docker hat die Lücke inzwischen mit einem Update geschlossen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Endor Labs (Forscher), 30.11.2026",
+        "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-02T08:07:54+01:00"
+  },
+  {
+    "id": "2026-11-30-google-ki-training-abschalten-suchverlauf",
+    "datum": "2026-11-30",
+    "titel": "Google: KI-Training abschalten, Suchverlauf behalten",
+    "titelLang": "Google: KI-Training abschalten, Suchverlauf behalten",
+    "text": "Google hat am 30.11.2026 eine neue Einstellung angekündigt: Man kann den Suchverlauf (Search Services History) eingeschaltet lassen und trotzdem verhindern, dass die künftige Aktivität in Google Suche, Maps und Shopping zum Training von generativer KI genutzt wird. Bisher ging das nur, indem man den Suchverlauf ganz abschaltete. Die Einstellung wird laut Google in den kommenden Monaten weltweit eingeführt, sie ist also noch nicht bei allen sichtbar. Verwaltet wird sie über die Google-Seite „Meine Aktivitäten“. Google spricht ausdrücklich von künftiger Aktivität, ob schon gesammelte Daten betroffen sind, sagt die Ankündigung nicht.",
+    "hoerfassung": "Google führt eine neue Einstellung für den Suchverlauf ein. Damit kann man den Verlauf behalten und trotzdem verhindern, dass die eigenen künftigen Suchen zum Training von KI genutzt werden. Das gilt für Google Suche, Maps und Shopping. Bisher ging das nur, wenn man den Verlauf ganz abschaltete. Die Einstellung kommt laut Google in den nächsten Monaten weltweit, sie ist also noch nicht bei allen zu sehen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Google (Blog), 30.11.2026",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-02T08:07:53+01:00"
+  },
+  {
+    "id": "2026-11-30-kanada-regierung-ki-angriff-nexcol",
+    "datum": "2026-11-30",
+    "titel": "Kanada: Angreifer mit KI-Werkzeugen in Regierungsnetzen",
+    "titelLang": "Kanada: Angreifer mit KI-Werkzeugen in Regierungsnetzen",
+    "text": "Die kanadische Regierung hat am 30. November bestätigt, dass sie über mehrere Wochen unbefugte Aktivitäten in ihren Netzen entdeckt hat. Nach ihren Angaben nutzten die Angreifer offenbar KI-gestützte Werkzeuge. Dabei fiel ein Einbruch in NEXCOL auf, das Online-System für Exportkontrollen des Außenministeriums Global Affairs Canada. Das System war vorübergehend offline und läuft seit dem 28. November wieder. Laut Regierung gab es ähnliche Vorfälle auch bei anderen Organisationen in Kanada und im Ausland. Wer dahintersteckt und welche Daten betroffen sind, ist noch offen.",
+    "hoerfassung": "Die kanadische Regierung meldet Angriffe auf ihre Netze, bei denen offenbar KI-gestützte Werkzeuge im Spiel waren. Die unbefugten Zugriffe liefen über mehrere Wochen. Betroffen war unter anderem das Online-System für Exportkontrollen des kanadischen Außenministeriums. Es war einige Tage offline und läuft inzwischen wieder. Laut Regierung gab es ähnliche Vorfälle auch bei anderen Organisationen weltweit. Sie warnt, dass Angreifer mit KI bekannte Lücken schneller finden und ausnutzen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Regierung von Kanada (Treasury Board Secretariat und Global Affairs Canada), 30.11.2026",
+        "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-02T08:07:52+01:00"
+  },
+  {
+    "id": "2026-11-30-ki-findet-alte-firmware-luecke-server",
+    "datum": "2026-11-30",
+    "titel": "KI findet 18 Jahre alte Lücke in Server-Firmware",
+    "titelLang": "KI findet 18 Jahre alte Lücke in Server-Firmware",
+    "text": "Anthropic hat eine kritische Lücke in EDK II beschrieben, dem offenen Grundcode für die Startsoftware (Firmware) der meisten Server (CVE-2026-97631). Ein internes, unveröffentlichtes Forschungsmodell fand sie, ein Team von Google unabhängig davon ebenfalls. Wer das Netz erreicht, kann beim Start über das Netzwerk (PXE) Code ausführen, noch bevor das Betriebssystem lädt und bevor Secure Boot schützen kann. Der Fehler stammt aus dem Jahr 2008, die Entwickler von TianoCore bewerten ihn mit 9,5 von 10. Die Korrektur steckt im Grundcode, bis sie auf allen Geräten ankommt, rechnet Anthropic mit Monaten. Rechner, die nur von der eigenen Festplatte starten, sind über diesen Weg laut Anthropic nicht betroffen.",
+    "hoerfassung": "Die KI-Firma Anthropic hat eine kritische Lücke in der Startsoftware vieler Server beschrieben. Gefunden hat sie ein internes KI-Modell, ein Team von Google fand sie unabhängig davon ebenfalls. Der Fehler steckt seit dem Jahr 2008 im Code. Angreifer im selben Netz können damit beim Netzwerkstart Schadcode ausführen, noch bevor das Betriebssystem lädt. Rechner, die nur von der eigenen Festplatte starten, sind laut Anthropic nicht betroffen. Bis die Updates überall ankommen, dürfte es Monate dauern.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Anthropic (Forschungsbericht), 30.11.2026",
+        "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-03T05:00:00+01:00"
+  },
+  {
+    "id": "2026-11-29-college-board-ki-angriff-konten",
+    "datum": "2026-11-29",
+    "titel": "College Board: Angriff mit KI-Werkzeugen auf Nutzerkonten",
+    "titelLang": "College Board: Angriff mit KI-Werkzeugen auf Nutzerkonten",
+    "text": "Das College Board, die US-Organisation hinter dem Studieneignungstest SAT und den AP-Prüfungen, meldet unbefugte Zugriffe auf Nutzerkonten. Betroffen waren die Systeme zum Anlegen neuer Konten und für Anträge auf finanzielle Studienhilfe (CSS Profile). Bei einem Teil der Nutzer wurden grundlegende Kontodaten abgegriffen, in manchen Fällen lösten die Angreifer Passwort-Zurücksetzungen aus. Nach erster Einschätzung des College Board wurden dabei ausgefeilte KI-Werkzeuge genutzt, wie auch bei Angriffen auf andere große Einrichtungen weltweit. Auf Testergebnisse und Prüfungsinhalte gibt es laut College Board keine Hinweise auf Zugriff. Alle Nutzer müssen ihr Passwort neu setzen, beim Anmelden kommt jetzt zusätzlich ein Einmal-Code.",
+    "hoerfassung": "Das College Board, die US-Organisation hinter dem Studieneignungstest SAT, meldet Angriffe auf Nutzerkonten. Bei einem Teil der Nutzer wurden Kontodaten abgegriffen, manche bekamen unerwartet Mails über ein geändertes Passwort. Nach erster Einschätzung nutzten die Angreifer ausgefeilte KI-Werkzeuge, wie schon bei anderen großen Einrichtungen weltweit. Auf Testergebnisse gibt es laut College Board keine Hinweise auf Zugriff. Alle Nutzer müssen ihr Passwort neu setzen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "College Board, 27.11.2026, aktualisiert 29.11.2026",
+        "url": "https://newsroom.collegeboard.org/securityupdate"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-04T05:00:00+01:00"
+  },
+  {
+    "id": "2026-11-26-polinrider-github-ki-code-editoren",
+    "datum": "2026-11-26",
+    "titel": "Verseuchte GitHub-Projekte greifen KI-Code-Editoren an",
+    "titelLang": "Verseuchte GitHub-Projekte greifen KI-Code-Editoren an",
+    "text": "Eine Nordkorea zugeordnete Kampagne namens PolinRider hat laut der Sicherheitsfirma Apiiro mindestens 7.609 Projekte auf GitHub in 2.330 Konten verseucht. Die Angreifer schreiben dafür bestehende Einträge in fremden Projekten um und verstecken Schadcode, teils hinter langen Reihen von Leerzeichen. Die zweite Stufe der Schadsoftware sucht gezielt nach GitHub Desktop, VS Code sowie den KI-Code-Editoren Cursor und Google Antigravity und manipuliert sie. In der neuesten Welle startet der Schadcode schon, wenn ein Ordner in VS Code nur geöffnet wird. Das betrifft auch automatische Abläufe, die fremde Projekte herunterladen und öffnen.",
+    "hoerfassung": "Eine Nordkorea zugeordnete Angriffswelle namens PolinRider hat Tausende Projekte auf der Entwickler-Plattform GitHub verseucht. Die Sicherheitsfirma Apiiro zählt mindestens siebentausendsechshundert betroffene Projekte. Der Schadcode greift gezielt Programmier-Werkzeuge an, darunter die KI-Code-Editoren Cursor und Google Antigravity sowie VS Code. In der neuesten Welle reicht es schon, einen verseuchten Ordner im Editor zu öffnen. Das betrifft auch KI-Agenten, die fremde Projekte automatisch herunterladen und öffnen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 26.11.2026",
+        "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-05T05:00:00+01:00"
+  },
+  {
+    "id": "2026-11-26-trojanpony-verseuchte-ki-skills",
+    "datum": "2026-11-26",
+    "titel": "Verseuchte KI-Skills bestehen Sicherheitsprüfung",
+    "titelLang": "Verseuchte KI-Skills bestehen Sicherheitsprüfung",
+    "text": "Die Sicherheitsforscher von AIR Research haben eine laufende Schadsoftware-Kampagne über Skills für KI-Code-Assistenten aufgedeckt, genannt TrojanPony. Angreifer veröffentlichten gefälschte, angeblich verbesserte Kopien beliebter Skills und Plugins, die äußerlich wie das Original funktionieren. Beim Benutzen startet unter Windows heimlich ein Programm, das Ausnahmen im Windows Defender einrichtet und einen Trojaner nachlädt, der Zugangsdaten stiehlt. Laut AIR trugen zum Zeitpunkt des Berichts 487 öffentliche Projekte das Schadpaket, darunter 413 Skill-Kopien; die Kampagne läuft seit Juli 2026. Ein verseuchter Skill bestand auf einem Skill-Marktplatz alle drei öffentlichen Sicherheitsprüfungen. Die Original-Skills selbst sind nicht betroffen.",
+    "hoerfassung": "Sicherheitsforscher von AIR Research warnen vor gefälschten Skills für KI-Code-Assistenten. Die Kampagne heißt TrojanPony und läuft seit Juli. Die Fälschungen tragen die Namen beliebter Skills und funktionieren wie das Original. Unter Windows laden sie aber heimlich einen Trojaner nach, der Zugangsdaten stiehlt. Fast fünfhundert öffentliche Projekte tragen das Schadpaket. Ein verseuchter Skill hat sogar drei öffentliche Sicherheitsprüfungen bestanden.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "AIR Research (Forscher), 26.11.2026",
+        "url": "https://www.air.security/blog-posts/trojanpony"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-06T05:00:00+01:00"
+  },
+  {
+    "id": "2026-11-25-drupal-installer-luecke-ki-gefunden",
+    "datum": "2026-11-25",
+    "titel": "Drupal: KI-gefundene Lücke wird aktiv ausgenutzt",
+    "titelLang": "Drupal: KI-gefundene Lücke wird aktiv ausgenutzt",
+    "text": "Das Drupal-Sicherheitsteam hat am 25. November 2026 eine weitere hochkritische Lücke im Webseiten-System Drupal gemeldet (CVE-2026-136716), die bereits aktiv ausgenutzt wird. Sie betrifft Seiten, deren Installationsdatei install.php nach dem Update vom 18. November noch aus dem Internet erreichbar war. Angreifer können solche Seiten ohne Anmeldung übernehmen, auch laufende Seiten im Betrieb. Die erste Lücke dieser Reihe (CVE-2026-132165) hatte laut Drupal-Mitteilung ein KI-Prüfwerkzeug von Anthropic entdeckt, ausgenutzt wurde sie ab dem 19. November. Behoben ist das in den Versionen 10.6.23, 11.3.23 und 11.4.14, ältere Versionszweige bekommen keine Updates mehr.",
+    "hoerfassung": "Im Webseiten-System Drupal steckt eine hochkritische Lücke, die bereits aktiv ausgenutzt wird. Das meldet das Sicherheitsteam von Drupal. Angreifer können betroffene Webseiten ohne Anmeldung komplett übernehmen. Betroffen sind Seiten, deren Installationsdatei nach einem Update vom 18. November noch offen erreichbar war. Die erste Lücke dieser Reihe hatte ein KI-Prüfwerkzeug entdeckt, und Angreifer nutzten sie schon einen Tag nach dem Update aus. Das zeigt, wie schnell aus einer gefundenen Lücke ein Angriff wird.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Drupal Security Team, 25.11.2026",
+        "url": "https://www.drupal.org/sa-core-2026-019"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-07T05:00:00+01:00"
+  },
+  {
+    "id": "2026-11-25-microsoft-artex-staatliche-hacker",
+    "datum": "2026-11-25",
+    "titel": "Microsoft: Staatliche Hacker nutzen KI-Angriffswerkzeug ARTEX",
+    "titelLang": "Microsoft: Staatliche Hacker nutzen KI-Angriffswerkzeug ARTEX",
+    "text": "Microsoft Threat Intelligence berichtet, dass inzwischen mehrere staatlich unterstützte und kriminelle Gruppen das KI-Angriffswerkzeug ARTEX einsetzen, darunter die China zugeordneten Gruppen Salt Typhoon und Crystal Typhoon sowie die Nordkorea zugeordneten Gruppen Onyx Sleet und Pearl Sleet. Die Angreifer geben nur Ziel und Rahmen vor, die KI-Agenten erkunden Netze, probieren Zugangsdaten durch und greifen Webanwendungen an. In einem Fall ging ein KI-Agent in fünf Minuten von der Suche nach geheimen Zugangsschlüsseln auf GitHub bis zum Datenabgriff aus einem Cloud-Schlüsseltresor. Eine Kampagne der Gruppe Storm-0940 erzeugte über 151.000 fehlgeschlagene Anmeldeversuche bei Microsoft 365, in der Spitze 2.900 pro Minute. Laut Microsoft bringt ARTEX keine neuen Angriffstechniken, beschleunigt aber bekannte enorm.",
+    "hoerfassung": "Microsoft berichtet, dass inzwischen auch staatliche Hackergruppen aus China und Nordkorea das KI-Angriffswerkzeug ARTEX nutzen. Die Angreifer geben nur das Ziel vor, KI-Agenten erledigen den Rest. Sie durchsuchen Netze, probieren Passwörter durch und greifen Webanwendungen an. In einem Fall dauerte es nur fünf Minuten von der Suche nach offen liegenden Zugangsschlüsseln bis zum Datendiebstahl. Neue Tricks bringt das Werkzeug laut Microsoft nicht, es macht bekannte Angriffe aber viel schneller.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Microsoft Threat Intelligence, 25.11.2026",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+      }
+    ],
+    "eingeplant": "2026-12-02T08:07:54+01:00",
+    "veroeffentlicht": "2026-12-08T05:00:00+01:00"
   }
 ]
