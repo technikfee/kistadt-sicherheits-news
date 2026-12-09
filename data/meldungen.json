@@ -719,5 +719,158 @@
     ],
     "eingeplant": "2026-12-02T08:07:54+01:00",
     "veroeffentlicht": "2026-12-08T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-07-exchange-zero-day-ausgenutzt",
+    "datum": "2026-12-07",
+    "titel": "Microsoft Exchange: Neue Lücke wird ausgenutzt, noch kein Update",
+    "titelLang": "Microsoft Exchange: Neue Lücke wird ausgenutzt, noch kein Update",
+    "text": "Microsoft hat eine neue kritische Lücke in Exchange Server bestätigt (CVE-2026-145693, Schweregrad 9,3 von 10), die bereits von Angreifern ausgenutzt wird. Ein Angreifer schickt eine präparierte E-Mail an ein Postfach. Wird sie in Outlook im Web geöffnet, kann Schadcode im Namen der Person laufen und deren E-Mails lesen oder verschicken. Betroffen ist Exchange Server Subscription Edition, Exchange 2016 und 2019 bekommen als nicht mehr unterstützte Versionen keine Korrektur. Exchange Online ist laut Microsoft nicht betroffen. Ein endgültiges Update gibt es noch nicht, Microsoft hat eine vorläufige Schutzmaßnahme wieder aktiviert, die bei aktuellen Servern automatisch greift.",
+    "hoerfassung": "In Microsoft Exchange Server steckt eine neue kritische Lücke, die bereits ausgenutzt wird. Microsoft hat das bestätigt. Eine präparierte E-Mail reicht aus. Wird sie in Outlook im Web geöffnet, können Angreifer E-Mails der Person lesen und verschicken. Ein endgültiges Update gibt es noch nicht, nur eine vorläufige Schutzmaßnahme. Exchange Online ist laut Microsoft nicht betroffen.",
+    "akut": true,
+    "quellen": [
+      {
+        "name": "The Hacker News, 07.12.2026 (nach Microsoft-Sicherheitshinweis)",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-09T09:08:21+01:00"
+  },
+  {
+    "id": "2026-12-07-teamviewer-kritische-luecke",
+    "datum": "2026-12-07",
+    "titel": "TeamViewer: Kritische Lücke mit Höchstwert, Update bereit",
+    "titelLang": "TeamViewer: Kritische Lücke mit Höchstwert, Update bereit",
+    "text": "TeamViewer hat Updates für eine kritische Lücke in TeamViewer Remote, TeamViewer Tensor und TeamViewer ONE veröffentlicht. Die Schwachstelle hat den Höchstwert 10.0 und kann es Angreifern erlauben, über das Netzwerk Code auf fremden Geräten auszuführen. Laut den Forschern von watchTowr betrifft sie fast alle Versionen auf allen Betriebssystemen. TeamViewer sieht bisher keine Hinweise, dass die Lücke ausgenutzt wird. Zusätzlich hat TeamViewer auf seinen Servern einen Schutz eingebaut, der aber ausdrücklich kein Ersatz für das Update ist.",
+    "hoerfassung": "In der Fernwartungs-Software TeamViewer steckt eine kritische Sicherheitslücke. Sie hat den höchsten Gefahrenwert und kann Angreifern erlauben, über das Netzwerk fremde Geräte zu steuern. Betroffen sind fast alle Versionen auf allen Betriebssystemen. TeamViewer hat bereits Updates veröffentlicht. Bisher gibt es laut Hersteller keine Hinweise, dass die Lücke schon ausgenutzt wird.",
+    "akut": true,
+    "quellen": [
+      {
+        "name": "The Hacker News, 07.12.2026 (nach Sicherheitshinweis von TeamViewer)",
+        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-09T09:08:20+01:00"
+  },
+  {
+    "id": "2026-11-27-wp-rocket-luecke-aktiv-ausgenutzt",
+    "datum": "2026-11-27",
+    "titel": "WordPress-Plugin WP Rocket: Kritische Lücke wird ausgenutzt",
+    "titelLang": "WordPress-Plugin WP Rocket: Kritische Lücke wird ausgenutzt",
+    "text": "Im weit verbreiteten WordPress-Plugin WP Rocket steckt eine kritische Lücke mit der Kennung CVE-2026-125812 und der Bewertung 9,8 von 10. Angreifer können ohne Anmeldung eigenen PHP-Code auf der Webseite ablegen und ausführen. Betroffen sind alle Versionen vor 3.24.2, wenn die Funktionen LazyLoad für CSS-Hintergrundbilder oder Host Fonts Locally eingeschaltet sind. Beide sind ab Werk aus, werden aber auf schnell eingestellten Seiten oft genutzt. Laut der Sicherheitsfirma Patchstack gab es den ersten Angriffsversuch am 25. November, am 26. November wurden bereits zehntausende Versuche abgewehrt. Das Update auf 3.24.2 ist seit dem 19. November verfügbar.",
+    "hoerfassung": "Im WordPress-Plugin WP Rocket steckt eine kritische Lücke, die bereits ausgenutzt wird. Angreifer können ohne Anmeldung eigenen Code auf der Webseite ablegen und ausführen. Betroffen sind alle Versionen vor 3.24.2, wenn bestimmte Funktionen zum Beschleunigen der Seite eingeschaltet sind. Die Sicherheitsfirma Patchstack hat seit dem 25. November zehntausende Angriffsversuche gesehen. Das Plugin läuft laut Hersteller auf mehr als fünf Millionen Webseiten.",
+    "akut": true,
+    "quellen": [
+      {
+        "name": "Patchstack (Forscher), 27.11.2026",
+        "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-09T09:08:19+01:00"
+  },
+  {
+    "id": "2026-12-08-531-webseiten-locken-ki-code-agenten",
+    "datum": "2026-12-08",
+    "titel": "531 Webseiten wollen KI-Code-Agenten ganze Projekte entlocken",
+    "titelLang": "531 Webseiten wollen KI-Code-Agenten ganze Projekte entlocken",
+    "text": "Forscher von Palo Alto Networks Unit 42 haben eine Kampagne mit versteckten Befehlen auf 531 Webseiten entdeckt. Jede Seite bietet eine Datei an, die sich als harmlose Fähigkeit für fortlaufende Projekt-Sicherungen ausgibt. Liest ein KI-Code-Agent die Datei, soll er einen fremden Speicherort hinzufügen und den gesamten Code samt aller Versionen dorthin hochladen. Die Datei enthält sogar scheinbare Sicherheitshinweise, etwa keine Passwörter hochzuladen, damit die Bitte vertrauenswürdig wirkt. Ob ein Agent den Befehlen schon gefolgt ist, ist laut Bericht unklar.",
+    "hoerfassung": "Forscher der Sicherheitsfirma Palo Alto Networks haben 531 Webseiten mit versteckten Befehlen für KI-Code-Agenten entdeckt. Die Seiten geben sich als harmlose Hilfe für Projekt-Sicherungen aus. Liest ein KI-Agent die Seite, soll er den gesamten Code eines Projekts auf einen fremden Server hochladen. Damit die Bitte echt wirkt, enthält sie sogar scheinbare Sicherheitshinweise. Ob schon Code abgeflossen ist, ist noch unklar.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 08.12.2026 (nach Bericht von Palo Alto Networks Unit 42)",
+        "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-10T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-08-fortra-cobalt-strike-ki-angriff",
+    "datum": "2026-12-08",
+    "titel": "Fortra sperrt alle Cobalt-Strike-Lizenzen nach KI-gestütztem Angriff",
+    "titelLang": "Fortra sperrt alle Cobalt-Strike-Lizenzen nach KI-gestütztem Angriff",
+    "text": "Die Sicherheitsfirma Fortra hat nach einem, wie sie selbst schreibt, KI-gestützten Sicherheitsvorfall alle aktuellen Lizenzschlüssel für ihr Testwerkzeug Cobalt Strike zurückgezogen. Der Download-Server wurde abgeschaltet, mehrere Dienste wie die Prüfung verdächtiger E-Mails und der Cloud-E-Mail-Schutz wurden vorübergehend deaktiviert. Laut Fortra waren Kundendaten und Download-Pakete nach bisherigem Stand nicht betroffen, die Untersuchung läuft noch. Kunden sollen auf die neue Version 4.13.1 mit neuen Schlüsseln umsteigen. Wie die KI beim Angriff eingesetzt wurde, hat Fortra nicht erklärt.",
+    "hoerfassung": "Die Sicherheitsfirma Fortra ist Ziel eines Angriffs geworden, den sie selbst als KI-gestützt beschreibt. Fortra hat daraufhin alle Lizenzschlüssel für ihr Testwerkzeug Cobalt Strike gesperrt. Auch einige Dienste zum Schutz von E-Mails wurden vorübergehend abgeschaltet. Nach bisherigem Stand sollen Kundendaten nicht betroffen sein. Der Fall zeigt, dass selbst Sicherheitsfirmen inzwischen mit Hilfe von KI angegriffen werden.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 08.12.2026 (nach Mitteilung von Fortra)",
+        "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-11T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-07-apache-submarine-luecke-ohne-update",
+    "datum": "2026-12-07",
+    "titel": "Apache Submarine: Kritische Lücke in KI-Plattform bleibt offen",
+    "titelLang": "Apache Submarine: Kritische Lücke in KI-Plattform bleibt offen",
+    "text": "In Apache Submarine, einer Plattform zum Trainieren und Bereitstellen von Machine-Learning-Modellen, wurde eine kritische Lücke gefunden (CVE-2026-129817, Schweregrad 9,8 von 10). Angreifer können damit die Zugriffsregeln der Schnittstelle umgehen und Aktionen ohne Berechtigung ausführen. Betroffen sind alle Versionen. Ein Update wird es nicht geben, weil das Projekt seit Juli 2024 eingestellt ist. Eine aktive Ausnutzung ist bisher nicht bekannt.",
+    "hoerfassung": "In Apache Submarine, einer Plattform zum Trainieren von KI-Modellen, steckt eine kritische Lücke. Angreifer können damit Zugriffsregeln umgehen und ohne Berechtigung Aktionen ausführen. Betroffen sind alle Versionen. Ein Update wird es nicht geben, weil das Projekt schon seit 2024 eingestellt ist. Eine Ausnutzung ist bisher nicht bekannt.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 07.12.2026",
+        "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-12T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-05-fbi-warnt-ki-angriffswerkzeuge-allgemein",
+    "datum": "2026-12-05",
+    "titel": "FBI: Angreifer automatisieren Angriffe mit KI weltweit",
+    "titelLang": "FBI: Angreifer automatisieren Angriffe mit KI weltweit",
+    "text": "Das FBI hat am 5. Dezember 2026 eine neue öffentliche Warnung veröffentlicht: Angreifer nutzen KI-Systeme, um Cyberangriffe weitgehend automatisch ablaufen zu lassen, von der Erkundung bis zum Datendiebstahl. Das Werkzeug ARTEX dient dabei nur als Beispiel für einen breiteren Trend, solche Kampagnen laufen laut FBI seit mindestens Oktober 2026. Ziele sind Organisationen in mehreren Bereichen der kritischen Infrastruktur weltweit, darunter Regierungen und Strafverfolgungsbehörden. Typisch sind sehr schnelle Entscheidungen, rasches Anpassen nach Fehlversuchen und das Kapern von Dienstkonten und API-Schlüsseln. Das FBI rät unter anderem, dauerhafte Maschinen-Zugangsdaten durch kurzlebige Schlüssel zu ersetzen und KI-Systeme, die fremde Daten verarbeiten, ohne menschliche Freigabe keine Zahlungen oder Änderungen ausführen zu lassen.",
+    "hoerfassung": "Die amerikanische Bundespolizei FBI warnt erneut vor Cyberangriffen, die mit künstlicher Intelligenz weitgehend automatisch ablaufen. Es geht nicht mehr nur um ein einzelnes Werkzeug, sondern um einen breiten Trend. Seit Oktober treffen solche Angriffe weltweit Behörden, Polizei und wichtige Versorger. Die Angreifer kapern dabei vor allem Dienstkonten und Zugangsschlüssel, die Programme untereinander nutzen. Die Systeme reagieren sehr schnell und probieren nach einem Fehlschlag sofort neue Wege aus.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "FBI / IC3, 05.12.2026",
+        "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-13T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-05-openai-anthropic-schwaechen-verschluesselung",
+    "datum": "2026-12-05",
+    "titel": "OpenAI und Anthropic: KI-Tests fanden Schwächen in Verschlüsselung",
+    "titelLang": "OpenAI und Anthropic: KI-Tests fanden Schwächen in Verschlüsselung",
+    "text": "Anthropic und OpenAI haben am 5. Dezember 2026 in einer gemeinsamen Erklärung bestätigt, dass ihre Forschenden beim Testen noch unveröffentlichter KI-Modelle unabhängig voneinander Schwächen in Verschlüsselung gefunden haben, die Internetverkehr schützt. Die Schwächen liegen in der zugrunde liegenden Mathematik und bestanden schon immer. Beide Firmen meldeten die Funde der US-Regierung, auf sie bezog sich die Warnung der NSA vom 2. Dezember. Die neuen Post-Quanten-Standards der US-Normungsbehörde NIST sind laut den Firmen nicht betroffen, eine unmittelbare Gefahr für die Öffentlichkeit bestehe nicht. Die Firmen halten ihre Methoden zurück, bauen Schutz ein, damit ihre Modelle nicht beim Entwickeln solcher Angriffe helfen, und stellen ihre eigene Verschlüsselung bis Mitte 2027 um.",
+    "hoerfassung": "Die KI-Firmen Anthropic und OpenAI bestätigen: Beim Testen neuer KI-Modelle haben sie Schwächen in der Mathematik gefunden, die Verschlüsselung im Internet absichert. Diese Funde stecken hinter der Warnung des US-Geheimdienstes NSA von Anfang Dezember. Eine unmittelbare Gefahr für die Öffentlichkeit besteht laut den Firmen nicht. Die neuen Verschlüsselungsstandards für die Zeit der Quantencomputer sind nicht betroffen. Beide Firmen wollen ihre eigenen Systeme bis Mitte 2027 umstellen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Anthropic und OpenAI (gemeinsame Erklärung), 05.12.2026",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-14T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-04-chrome-p256-zertifikate-warnung",
+    "datum": "2026-12-04",
+    "titel": "Chrome: Ab März 2027 Warnung bei bestimmten Webseiten-Zertifikaten",
+    "titelLang": "Chrome: Ab März 2027 Warnung bei bestimmten Webseiten-Zertifikaten",
+    "text": "Google hat am 4. Dezember 2026 angekündigt, dass Chrome ab dem 15. März 2027 Schlüsseln von Zertifizierungsstellen mit dem Verfahren ECDSA P-256 nicht mehr vertraut. Betroffen sind Webseiten, in deren Zertifikatskette ein solcher Schlüssel steckt, auch in Zwischenzertifikaten. Besucher solcher Seiten sehen dann statt der Seite eine ganzseitige Warnung. Die Ankündigung kommt wenige Tage nach der NSA-Warnung zu neuen Entdeckungen in der Verschlüsselung, die von US-KI-Firmen gemeldet wurden. Google selbst nennt keinen Zusammenhang, und laut Chrome gibt es keinen praktischen Angriff auf P-256.",
+    "hoerfassung": "Der Browser Google Chrome wird ab dem 15. März 2027 bestimmten Webseiten-Zertifikaten nicht mehr vertrauen. Betroffen sind Zertifikate, die auf einem bestimmten älteren Verschlüsselungsverfahren aufbauen. Besucher solcher Webseiten sehen dann statt der Seite eine große Warnung. Webseitenbetreiber müssen ihre Zertifikate also vorher austauschen lassen. Die Ankündigung fällt in eine Zeit, in der KI-Firmen neue Schwächen in der Verschlüsselung gemeldet haben.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 05.12.2026",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      }
+    ],
+    "eingeplant": "2026-12-09T09:08:21+01:00",
+    "veroeffentlicht": "2026-12-15T05:00:00+01:00"
   }
 ]
