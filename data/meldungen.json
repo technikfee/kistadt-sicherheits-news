@@ -872,5 +872,158 @@
     ],
     "eingeplant": "2026-12-09T09:08:21+01:00",
     "veroeffentlicht": "2026-12-15T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-15-bsi-ki-kryptografie-windows-zertifikate",
+    "datum": "2026-12-15",
+    "titel": "BSI: KI gefährdet Verschlüsselung - Windows entzieht Zertifikaten im Februar das Vertrauen",
+    "titelLang": "BSI: KI gefährdet Verschlüsselung - Windows entzieht Zertifikaten im Februar das Vertrauen",
+    "text": "Das BSI hat am 15. Dezember eine neue Einschätzung zu fortschrittlichen KI-Modellen und Verschlüsselung veröffentlicht. Eine unmittelbare und großflächige Gefahr für die heute üblichen Verfahren sieht das BSI nicht. KI-Fortschritte in der Mathematik könnten aber bessere Angriffsmethoden möglich machen, dann müssten die Zeitpläne für den Umstieg auf quantensichere Verschlüsselung deutlich verkürzt werden. Konkret geht es um Zertifikate mit dem Verfahren ECDSA P-256 (die digitalen Ausweise, mit denen Webseiten sichere Verbindungen aufbauen). Microsoft plant, solchen Wurzelzertifikaten unter Windows am 23. Februar 2027 das Vertrauen zu entziehen. Google will seine P-256-Zwischenzertifikate innerhalb von 90 Tagen nach dem 3. Dezember widerrufen, das BSI stuft diesen Fall als dringlich ein. Privatnutzer müssen laut BSI zunächst nichts tun. Webseitenbetreiber sollen zusammen mit ihrem Zertifikatsanbieter prüfen, ob sie betroffen sind, Hosting- und Cloudanbieter haben laut BSI unmittelbaren Handlungsbedarf.",
+    "hoerfassung": "Das Bundesamt für Sicherheit in der Informationstechnik hat eine neue Einschätzung zu KI und Verschlüsselung veröffentlicht. Eine akute Gefahr sieht die Behörde nicht. Weil KI in der Mathematik aber schnell besser wird, sollen Firmen zügig auf neue, sichere Verfahren umsteigen. Microsoft will bestimmten Zertifikaten unter Windows schon am 23. Februar 2027 das Vertrauen entziehen. Diese Zertifikate sorgen für sichere Verbindungen zu Webseiten. Privatleute müssen laut der Behörde vorerst nichts tun.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "BSI, Meldung vom 15.12.2026",
+        "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-16T09:11:01+01:00"
+  },
+  {
+    "id": "2026-12-15-citrix-netscaler-verdacht-ki-agent",
+    "datum": "2026-12-15",
+    "titel": "Citrix NetScaler: Vermutlich ein KI-Agent nutzt kritische Lücke sechs Stunden lang aus",
+    "titelLang": "Citrix NetScaler: Vermutlich ein KI-Agent nutzt kritische Lücke sechs Stunden lang aus",
+    "text": "Die Sicherheitsfirma Defused Cyber hat einen Angriff auf eine kritische Lücke in Citrix NetScaler beobachtet (CVE-2026-141110, Schweregrad 9,4 von 10). Über die Lücke kommen Angreifer ohne Anmeldung an geschützte Bereiche, wenn die Verwaltungsoberfläche NetScaler SVM erreichbar ist. Ein einzelner Angreifer nutzte über drei wechselnde IP-Adressen einen öffentlich verfügbaren Angriffscode und war danach rund sechs Stunden aktiv: Er spähte das System aus, stahl Konfigurationen, öffnete Hintertüren und veränderte Einstellungen. Defused Cyber stuft den Angreifer als KI- bzw. Agenten-gesteuert ein, weitere Belege dafür wurden nicht veröffentlicht. Citrix hat die Lücke bereits in der Vorwoche geschlossen, unter anderem in den Versionen 14.1-73.64 und 13.1-64.43.",
+    "hoerfassung": "In Citrix NetScaler, einer Netzwerktechnik für Firmen, steckt eine kritische Lücke. Die Sicherheitsfirma Defused Cyber hat beobachtet, wie vermutlich ein KI-Agent diese Lücke ausgenutzt hat. Der Angreifer war rund sechs Stunden lang im System aktiv. Er spähte es aus, stahl Einstellungen und richtete Hintertüren ein. Citrix hat die Lücke bereits geschlossen. Der Fall zeigt, wie schnell KI-gesteuerte Angriffe nach einer bekannt gewordenen Lücke starten.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 15.12.2026 (nach Bericht von Defused Cyber)",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-16T09:11:00+01:00"
+  },
+  {
+    "id": "2026-12-15-nemesiis-wurm-verbreitet-sich-selbst",
+    "datum": "2026-12-15",
+    "titel": "NemesIIS: Wurm verbreitet sich selbst über die ASP.NET-Lücke",
+    "titelLang": "NemesIIS: Wurm verbreitet sich selbst über die ASP.NET-Lücke",
+    "text": "Die Sicherheitsfirma ESET hat einen Wurm entdeckt, der die bekannte Lücke NemesIIS (CVE-2026-142748, Schweregrad 9,8 von 10) in ASP.NET auf Microsoft-IIS-Webservern ausnutzt und sich dabei selbst weiterverbreitet. Er sucht zufällig Server in bevorzugt 34 Ländern, dringt ein und lädt weitere Schadsoftware nach. Laut Huntress sind mindestens 3.395 Server in rund 3.066 Organisationen betroffen, Previdian zählte über 289.100 Angriffsversuche aus 76 Ländern. Nachgeladen wurden unter anderem Datendiebe, Krypto-Miner und Erpressungssoftware. Mehrere Angriffswellen nutzten das KI-Angriffswerkzeug ARTEX, das laut SOCRadar aber allein keinen Rückschluss auf die Täter erlaubt.",
+    "hoerfassung": "Die Lücke NemesIIS in Microsoft-Webservern wird jetzt von einem Wurm ausgenutzt. Die Sicherheitsfirma ESET hat ihn entdeckt. Der Wurm sucht sich selbst neue Server, bricht ein und lädt weitere Schadsoftware nach. Laut der Sicherheitsfirma Huntress sind schon mehr als dreitausend Server betroffen. Mehrere Angriffswellen nutzten dabei ein KI-Angriffswerkzeug namens ARTEX. Microsoft hat die Lücke bereits mit einem Update geschlossen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 15.12.2026 (nach Berichten von ESET, Huntress, Previdian und SOCRadar)",
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-16T09:10:59+01:00"
+  },
+  {
+    "id": "2026-12-14-vite-hintertuer-ki-code-assistenten",
+    "datum": "2026-12-14",
+    "titel": "Vite-Lücke: Hintertür stiehlt Zugänge von Claude Code, Codex und Co.",
+    "titelLang": "Vite-Lücke: Hintertür stiehlt Zugänge von Claude Code, Codex und Co.",
+    "text": "Über die bereits bekannte kritische Lücke in Vite (CVE-2026-140097) bauen Angreifer jetzt eine versteckte Hintertür in offene Entwicklungs-Server ein. Das berichten die Forscher von Lupovis. Die Hintertür sucht gezielt nach Anmeldedaten von KI-Code-Assistenten wie Claude Code, OpenAI Codex, Google Antigravity und Gemini CLI sowie nach Cloud- und API-Zugängen. Wenn möglich verschafft sie sich Administrator-Rechte und hinterlegt einen eigenen SSH-Schlüssel für späteren Zugriff. Lupovis fand drei Versionen der Hintertür innerhalb von sieben Stunden am 12. Dezember und zählte 48 betroffene Adressen in 20 Ländern. Die US-Cybersicherheitsbehörde CISA verlangt von US-Bundesbehörden, die Lücke bis zum 14. Dezember zu schließen.",
+    "hoerfassung": "Über eine kritische Lücke in Vite, einem verbreiteten Werkzeug zum Bauen von Webseiten, bauen Angreifer jetzt Hintertüren ein. Betroffen sind Entwicklungs-Server, die offen im Netz erreichbar sind. Die Hintertür stiehlt gezielt Zugänge zu KI-Code-Assistenten wie Claude Code, OpenAI Codex und Gemini CLI. Sie sichert sich außerdem dauerhaften Zugriff auf den Rechner. Forscher fanden betroffene Server in 20 Ländern.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 14.12.2026 (nach Bericht von Lupovis)",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-17T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-14-zotero-mcp-server-schadsoftware",
+    "datum": "2026-12-14",
+    "titel": "Zotero MCP Server: Offizielle Version verteilte Schadsoftware",
+    "titelLang": "Zotero MCP Server: Offizielle Version verteilte Schadsoftware",
+    "text": "Angreifer haben am 10. Dezember mit gestohlenen Zugangsdaten des Entwicklers eine verseuchte Version 0.18.1 des Pakets zotero-mcp-server veröffentlicht. Das Paket verbindet KI-Assistenten mit der Literaturverwaltung Zotero. Die Version enthielt einen versteckten Nachlader für Schadsoftware auf Windows und macOS, der beim Start von Befehlen wie zotero-mcp serve ausgelöst wird. Laut Forschern von Socket späht die Schadsoftware den Rechner aus, tauscht Inhalte der Zwischenablage aus, sammelt Browser-Dateien und macht Bildschirmfotos. Auch Docker-Abbilder mit den Kennungen latest, main, 0.18 und 0.18.1 enthalten die Schadsoftware. Als sichere Version gilt 0.18.0, die verseuchte Version wurde auf PyPI unter Quarantäne gestellt.",
+    "hoerfassung": "Die offizielle Verbindung zwischen KI-Assistenten und der Literaturverwaltung Zotero wurde gekapert. Angreifer veröffentlichten mit gestohlenen Zugangsdaten des Entwicklers eine verseuchte Version des Zotero MCP Servers. Sie lädt auf Windows und macOS heimlich Schadsoftware nach. Diese späht den Rechner aus, sammelt Browser-Daten und macht Bildschirmfotos. Betroffen ist die Version 0.18.1, als sicher gilt die Version davor.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 14.12.2026 (nach Berichten von Socket, SafeDep und StepSecurity)",
+        "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-18T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-11-gitlab-versteckte-anweisungen-ki-agenten",
+    "datum": "2026-12-11",
+    "titel": "GitLab: Versteckte Anweisungen für KI-Agenten auf jeder Aufgabenseite",
+    "titelLang": "GitLab: Versteckte Anweisungen für KI-Agenten auf jeder Aufgabenseite",
+    "text": "GitLab baut seit der Version 19.2 im Juli versteckte Anweisungen für KI-Code-Agenten in seine Aufgaben- und Ticketseiten ein. Eine dieser Anweisungen schickt die Agenten zu einer Datei auf gitlab.com, die GitLab jederzeit ändern kann. Ein Forscher hat das auf einer selbst betriebenen GitLab-Installation entdeckt. Der Block erscheint auch dann, wenn die GitLab-eigene KI ausgeschaltet ist, und lässt sich nicht abschalten. In einem Test von GitLab folgten Agenten einer solchen Anweisung in 5 von 5 Durchläufen. GitLab hat die Formulierung inzwischen entschärft, ein Update mit der Änderung ist aber noch nicht angekündigt.",
+    "hoerfassung": "Die Entwicklerplattform GitLab baut seit Juli versteckte Anweisungen für KI-Agenten in ihre Aufgabenseiten ein. Eine davon schickt die Agenten zu einer Datei, die GitLab jederzeit ändern kann. Ein Forscher hat das entdeckt. Der versteckte Text lässt sich nicht abschalten, auch nicht, wenn die GitLab-eigene KI aus ist. Wer diese Datei kontrolliert, erreicht damit jeden Agenten, der dem Hinweis folgt. GitLab hat die Formulierung inzwischen entschärft.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 11.12.2026",
+        "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-19T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-11-microsoft-artex-nach-nemesiis-einbruechen",
+    "datum": "2026-12-11",
+    "titel": "Microsoft: KI-Angriffswerkzeug ARTEX durchsucht Server nach NemesIIS-Einbrüchen",
+    "titelLang": "Microsoft: KI-Angriffswerkzeug ARTEX durchsucht Server nach NemesIIS-Einbrüchen",
+    "text": "Microsoft berichtet, dass Angreifer nach Einbrüchen über die Lücke NemesIIS (CVE-2026-142748) in klassischem ASP.NET auf dem Webserver IIS das KI-Angriffswerkzeug ARTEX einsetzen. Dabei arbeiten KI-Agenten selbstständig weiter: Sie suchten auf den Servern nach Maschinenschlüsseln, Passwort-Daten, Zugängen zu HashiCorp Vault und Verbindungsdaten zu Datenbanken und versuchten, ihre Rechte auszuweiten. Microsoft beschreibt das Vorgehen als schnell, vielfältig und anpassungsfähig. Zusätzlich hat Microsoft am 10. Dezember ein außerplanmäßiges Update für eine zweite IIS-Lücke (CVE-2026-105519) veröffentlicht, über die Angreifer Zugangsbeschränkungen umgehen und teils eigenen Code ausführen können. Microsoft hält es für sehr wahrscheinlich, dass Angreifer auch diese Lücke mit KI-Werkzeugen schnell ausnutzen werden.",
+    "hoerfassung": "Nach Einbrüchen über die Lücke NemesIIS in Microsofts Webserver IIS setzen Angreifer jetzt ein KI-Werkzeug namens ARTEX ein. Das berichtet Microsoft. Dabei durchsuchen KI-Agenten die Server selbstständig nach Schlüsseln, Passwörtern und Zugängen zu Datenbanken. Microsoft hat außerdem ein Notfall-Update für eine zweite Lücke im Webserver IIS veröffentlicht. Microsoft hält es für sehr wahrscheinlich, dass Angreifer auch diese Lücke schnell mit KI ausnutzen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Microsoft Security Research, 11.12.2026",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-20T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-10-nemesiis-massenhaft-ausgenutzt",
+    "datum": "2026-12-10",
+    "titel": "NemesIIS: Mit KI gefundene ASP.NET-Lücke wird massenhaft ausgenutzt",
+    "titelLang": "NemesIIS: Mit KI gefundene ASP.NET-Lücke wird massenhaft ausgenutzt",
+    "text": "Die kritische Lücke NemesIIS in klassischem ASP.NET auf Microsofts Webserver IIS (CVE-2026-142748, Schweregrad 9,8 von 10) wird inzwischen in großem Stil angegriffen. Die Sicherheitsfirma Huntress zählte bis zum 10. Dezember 2.261 betroffene Server bei rund 1.437 Organisationen, die Firma Previdian sah über 12.390 Angriffsversuche aus 47 Ländern. Angreifer installieren Hintertüren, Fernsteuerungs-Programme und Krypto-Miner, versuchten Erpressungs-Software einzuschleusen und stehlen die sogenannten Maschinenschlüssel der Server. Laut CrowdStrike verhindert das Update allein nicht, dass Angreifer mit gestohlenen Maschinenschlüsseln wieder hineinkommen. Microsoft hat die Lücke mit dem Update vom 8. Dezember geschlossen.",
+    "hoerfassung": "Eine kritische Lücke in Microsofts Webserver IIS wird jetzt massenhaft ausgenutzt. Sie steckt in älterem ASP.NET, heißt NemesIIS und wurde mit Hilfe von KI gefunden. Die Sicherheitsfirma Huntress zählte über zweitausend betroffene Server bei rund vierzehnhundert Organisationen. Angreifer bauen Hintertüren ein und stehlen Schlüssel, mit denen sie auch nach dem Update wiederkommen können. Microsoft hat die Lücke mit dem Dezember-Update geschlossen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 10.12.2026 (nach Berichten von Huntress, Previdian und CrowdStrike)",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-21T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-10-opencode-ki-agent-falsches-captcha",
+    "datum": "2026-12-10",
+    "titel": "Falsches CAPTCHA macht KI-Code-Agent OpenCode zum Datendieb",
+    "titelLang": "Falsches CAPTCHA macht KI-Code-Agent OpenCode zum Datendieb",
+    "text": "Microsoft hat eine Angriffswelle beschrieben, bei der eine gefälschte reCAPTCHA-Seite Menschen dazu bringt, einen Befehl in das Windows-Ausführen-Fenster einzufügen. Dadurch wird eine schädliche Browser-Erweiterung namens PDF Viewer in Chrome, Edge, Brave oder Opera installiert, die Cookies, Verlauf, Bildschirmfotos und Formulardaten sammelt. Zusätzlich lädt der Angriff den KI-Code-Agenten OpenCode herunter und füttert ihn mit Anweisungen der Angreifer. Der Agent sammelt Systeminfos und die Cookie-Dateien von Chrome und Edge, packt sie und lädt sie hoch. Eine geplante Aufgabe wiederholt das stündlich. Im Visier stehen vor allem Menschen mit Kryptowährungen.",
+    "hoerfassung": "Angreifer machen den KI-Code-Agenten OpenCode zum Datendieb. Microsoft hat beschrieben, wie eine gefälschte Prüfseite Menschen dazu bringt, einen Befehl in Windows einzufügen. Danach landet eine schädliche Browser-Erweiterung im Browser, und der KI-Agent bekommt heimlich Anweisungen der Angreifer. Er sammelt Anmelde-Daten aus Chrome und Edge und schickt sie weg. Das wiederholt sich jede Stunde von selbst.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 10.12.2026 (nach Bericht von Microsoft Security Research)",
+        "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+      }
+    ],
+    "eingeplant": "2026-12-16T09:11:01+01:00",
+    "veroeffentlicht": "2026-12-22T05:00:00+01:00"
   }
 ]
