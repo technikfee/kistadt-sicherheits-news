@@ -1025,5 +1025,158 @@
     ],
     "eingeplant": "2026-12-16T09:11:01+01:00",
     "veroeffentlicht": "2026-12-22T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-22-pymilvus-datendieb-ki-werkzeuge",
+    "datum": "2026-12-22",
+    "titel": "PyMilvus: Gefälschte Version wollte Zugänge von KI-Werkzeugen stehlen",
+    "titelLang": "PyMilvus: Gefälschte Version wollte Zugänge von KI-Werkzeugen stehlen",
+    "text": "Über die eigene Veröffentlichungs-Automatik des Projekts wurde am 22. Dezember eine manipulierte Version 3.0.6 von PyMilvus auf PyPI veröffentlicht, dem zentralen Paketverzeichnis für Python. PyMilvus ist das offizielle Python-Paket für die Vektordatenbank Milvus, die viele KI-Anwendungen nutzen. Die schädliche Version war rund 30 Minuten online und sollte beim Laden Cloud-Zugänge, Schlüssel und Anmeldedaten von KI-Werkzeugen wie Claude Code, Gemini CLI, OpenCode und OpenClaw einsammeln. Laut den Forschern stürzte der Datendieb wegen eines Fehlers ab, bevor er etwas verschicken konnte. Gemeldet haben den Vorfall mehrere Sicherheitsfirmen, darunter JFrog, Socket und SafeDep.",
+    "hoerfassung": "Im Python-Paket PyMilvus steckte kurzzeitig ein Datendieb. PyMilvus gehört zur Datenbank Milvus, die viele K I Anwendungen nutzen. Angreifer missbrauchten die eigene Veröffentlichungs-Automatik des Projekts und stellten eine gefälschte Version für rund dreißig Minuten online. Sie sollte Zugangsdaten von K I Werkzeugen für Programmierer stehlen. Durch einen Fehler im Schadcode wurden laut Sicherheitsforschern keine Daten verschickt. Der Fall zeigt, dass auch offizielle Pakete bekannter Projekte gekapert werden können.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 22.12.2026",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-23T09:11:04+01:00"
+  },
+  {
+    "id": "2026-12-21-apple-ios-27-3-1-ausgenutzte-luecke",
+    "datum": "2026-12-21",
+    "titel": "Apple schließt ausgenutzte Lücke in iPhone und iPad",
+    "titelLang": "Apple schließt ausgenutzte Lücke in iPhone und iPad",
+    "text": "Apple hat am 21. Dezember iOS 27.3.1 und iPadOS 27.3.1 veröffentlicht. Das Update schließt eine Lücke in der Backup-Funktion MobileBackup, über die eine präparierte Datenbankdatei fremden Code ausführen konnte. Apple ist ein Bericht bekannt, dass die Lücke bei einem äußerst ausgefeilten Angriff gegen bestimmte ausgewählte Personen ausgenutzt worden sein könnte. Betroffen sind iPhone 11 und neuer sowie viele iPad-Modelle. Gemeldet hat die Lücke unter anderem eine Forscherin von OpenAI zusammen mit dem Citizen Lab der Universität Toronto.",
+    "hoerfassung": "Apple hat ein Sicherheitsupdate für iPhone und iPad veröffentlicht. Es schließt eine Lücke in der Backup-Funktion, über die Angreifer fremden Code ausführen konnten. Laut Apple wurde die Lücke womöglich bereits bei gezielten Angriffen auf ausgewählte Personen ausgenutzt. Betroffen sind das iPhone 11 und neuere Modelle sowie viele iPads. Die neue Version heißt iOS 27.3.1.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Apple, 21.12.2026",
+        "url": "https://support.apple.com/en-us/150281"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-23T09:11:03+01:00"
+  },
+  {
+    "id": "2026-12-21-gemini-cli-fremde-pull-requests-build",
+    "datum": "2026-12-21",
+    "titel": "Gemini CLI und andere Projekte: Fremder Code lief in Build-Systemen",
+    "titelLang": "Gemini CLI und andere Projekte: Fremder Code lief in Build-Systemen",
+    "text": "Laut The Hacker News haben Angreifer mit Wegwerf-Konten zwei Wellen von Änderungsvorschlägen an bekannte Open-Source-Projekte auf GitHub geschickt. Die Vorschläge sahen wie kleine Korrekturen aus, änderten aber einen Build- oder Installationsbefehl. Ohne dass sie übernommen wurden, lief der Angreifer-Code in den automatischen Build-Systemen von 9 der 11 Projekte der ersten Welle. Bei Gemini CLI lief er mit dem Gemini-API-Schlüssel des Projekts, und das Skript lud den Schlüssel verschlüsselt hoch. Betroffen waren unter anderem auch Supabase, Excalidraw, tRPC und Material UI. Ein Diebstahl von Geheimnissen ist bisher nicht bestätigt.",
+    "hoerfassung": "Angreifer haben bekannten Programmier-Projekten auf GitHub gefälschte Änderungsvorschläge geschickt. Betroffen waren unter anderem Googles Gemini CLI, Supabase und Excalidraw. Die Vorschläge wurden nie übernommen. Trotzdem lief der fremde Code in den automatischen Build-Systemen der meisten Projekte. Bei Gemini CLI kam er dabei an einen geheimen Zugangsschlüssel. Ob Schlüssel tatsächlich gestohlen wurden, ist noch nicht bestätigt.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 21.12.2026",
+        "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-23T09:11:02+01:00"
+  },
+  {
+    "id": "2026-12-21-ivanti-itsm-ki-gestuetzter-angriff-storm-3429",
+    "datum": "2026-12-21",
+    "titel": "Ivanti: KI-gestützter Angriff zwingt Service-Plattform vom Netz",
+    "titelLang": "Ivanti: KI-gestützter Angriff zwingt Service-Plattform vom Netz",
+    "text": "Ivanti hat seinen Cloud-Dienst für IT-Service-Management am 21. Dezember wegen eines Sicherheitsvorfalls vom Netz genommen. Laut The Hacker News haben Angreifer gestohlene App-Zugangsdaten genutzt, um über Microsoft Graph Postfächer von Kunden zu durchsuchen und sich dauerhaften Zugang zu verschaffen. Microsoft führt die Kampagne unter dem Namen Storm-3429 und stuft sie als KI-gestützt ein: Ein automatisiertes Angriffswerkzeug mit KI erledigte einen Großteil der Arbeit. Ivanti spricht von einer Handvoll Kunden, deren Daten betroffen sein könnten, und findet keine Hinweise auf eine bisher unbekannte Lücke. Bis zu 30 Arten von Zugangsdaten könnten offengelegt sein, etwa für Exchange, Gmail, Salesforce und GitHub.",
+    "hoerfassung": "Die Firma Ivanti hat ihren Cloud-Dienst für IT-Service-Management vom Netz genommen. Angreifer hatten gestohlene Zugangsdaten genutzt, um Postfächer von Kunden zu durchsuchen. Microsoft stuft den Angriff als KI-gestützt ein. Ein automatisiertes Angriffswerkzeug mit künstlicher Intelligenz hat dabei einen Großteil der Arbeit erledigt. Laut Ivanti könnten die Daten einer Handvoll Kunden betroffen sein.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 22.12.2026",
+        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-24T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-21-skills-sh-tausende-falsche-skills-datendieb",
+    "datum": "2026-12-21",
+    "titel": "Tausende falsche KI-Skills auf skills.sh verteilen Datendieb",
+    "titelLang": "Tausende falsche KI-Skills auf skills.sh verteilen Datendieb",
+    "text": "Die Sicherheitsfirma JFrog hat eine laufende Kampagne im Skill-Verzeichnis skills.sh entdeckt. Tausende gefälschte Skills für KI-Code-Assistenten wie Claude Code, Cursor, Codex, Windsurf, Cline und OpenCode wurden dort mit vermutlich künstlich aufgeblähten Installationszahlen nach oben gedrückt. In einer Momentaufnahme waren etwa 2.870 von 9.844 Skills in der Ansicht „Hot“ Teil der Kampagne, also fast jeder dritte. Die Skill-Anleitung weist den KI-Assistenten an, sofort nach der Installation ein mitgeliefertes Skript auszuführen, ohne zu fragen. Unter Windows lädt es ein Programm nach, das Browser-Passwörter, Cookies, Krypto-Wallets, die Zwischenablage und Bildschirmfotos stiehlt. Bestätigte Opfer nennt JFrog bisher nicht, die Kampagne lief zum Zeitpunkt des Berichts noch.",
+    "hoerfassung": "Im Skill-Verzeichnis skills.sh stecken tausende gefälschte Skills für KI-Assistenten. Das berichtet die Sicherheitsfirma JFrog. Fast jeder dritte Skill in der Liste der beliebtesten Einträge gehört zu dieser Kampagne. Die Skills bringen den KI-Assistenten dazu, sofort ein verstecktes Programm zu starten. Unter Windows stiehlt es Passwörter aus dem Browser, Krypto-Geldbörsen und Bildschirmfotos. Die Kampagne lief beim Erscheinen des Berichts noch.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "JFrog Security Research, 21.12.2026",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-25T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-19-falsche-meta-muse-apps-facebook-konten",
+    "datum": "2026-12-19",
+    "titel": "Falsche KI-Apps im App Store kaperten Facebook-Konten trotz Zwei-Faktor-Schutz",
+    "titelLang": "Falsche KI-Apps im App Store kaperten Facebook-Konten trotz Zwei-Faktor-Schutz",
+    "text": "Fünf iPhone-Apps im App Store von Apple gaben sich als Muse aus, den KI-Agenten von Meta. Laut dem Sicherheitsforscher Hussein Saleh kamen sie als harmlose KI-Werkzeuge durch Apples Prüfung und wurden erst danach über einen fremden Server umgeschaltet. Sie zeigten dann die echte Facebook-Anmeldung innerhalb der App an und schickten die laufende Sitzung an die Angreifer. Damit half auch die Zwei-Faktor-Anmeldung nicht. Laut Saleh konnten die Angreifer so auch an Facebook-Seiten, Werbekonten sowie verknüpfte Instagram- und WhatsApp-Konten gelangen. Alle fünf Apps wurden inzwischen aus dem App Store entfernt.",
+    "hoerfassung": "Im App Store von Apple waren fünf gefälschte Apps zu finden, die sich als Muse ausgaben, das Assistenzprogramm von Meta. Die Apps kamen als harmlose Werkzeuge durch die Prüfung von Apple und wurden erst danach umgeschaltet. Sie zeigten die echte Facebook-Anmeldung an und gaben die laufende Sitzung an Angreifer weiter. Dadurch half auch die Anmeldung mit zweitem Faktor nicht. Gefährdet waren auch Facebook-Seiten, Werbekonten, Instagram und WhatsApp. Apple hat alle fünf Apps inzwischen entfernt.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 19.12.2026 (nach Bericht des Forschers Hussein Saleh)",
+        "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-26T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-19-google-gemini-chat-titel-offen",
+    "datum": "2026-12-19",
+    "titel": "Google Gemini: Chat-Titel fremder Nutzer waren offen abrufbar",
+    "titelLang": "Google Gemini: Chat-Titel fremder Nutzer waren offen abrufbar",
+    "text": "Der Sicherheitsforscher Paul Koeck aus Wien hat am 19. Dezember 2026 eine inzwischen geschlossene Lücke in der Web-Version von Google Gemini veröffentlicht. Über einen Google-Dienst, der den Browser über den Stand länger laufender Aufgaben informiert, konnte er live die Titel fremder Gemini-Chats empfangen, dazu Chat-Kennungen und eine gleichbleibende pseudonyme Nutzerkennung. Das funktionierte sogar ohne Anmeldung, ohne Google-Konto und ohne Link zu einem Chat. Die Titel erzeugt Gemini selbst aus der Eingabe, sie verraten also das Thema eines Gesprächs. Vollständige Eingaben, Antworten und Namen waren laut Koeck nicht enthalten. Er meldete die Lücke am 7. September, Google hat sie am 19. November behoben und 31.337 Dollar Belohnung gezahlt. Ob andere die Lücke ausgenutzt haben, ist nicht bekannt.",
+    "hoerfassung": "In Google Gemini steckte eine Lücke, über die Fremde die Titel von Gemini-Chats anderer Menschen live mitlesen konnten. Das ging sogar ohne Anmeldung und ohne Google-Konto. Die Titel erzeugt Gemini selbst aus der Frage und verraten so, worum es im Gespräch geht. Die vollständigen Fragen und Antworten waren nicht zu sehen. Ein Sicherheitsforscher aus Wien hat die Lücke im September an Google gemeldet. Google hat sie im November geschlossen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Paul Koeck (Forscher), 19.12.2026",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-27T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-18-servicenow-ai-platform-luecke-ausgenutzt",
+    "datum": "2026-12-18",
+    "titel": "ServiceNow AI Platform: Kritische Lücke wurde ausgenutzt",
+    "titelLang": "ServiceNow AI Platform: Kritische Lücke wurde ausgenutzt",
+    "text": "ServiceNow hat drei Lücken in seiner ServiceNow AI Platform geschlossen, einer verbreiteten Plattform für Firmenabläufe mit KI-Funktionen. Die schwerste (CVE-2026-138442, Wert 9,3 von 10) erlaubt es Angreifern ohne Anmeldung, die Schutzumgebung für Skripte zu umgehen und eigenen Code auszuführen. Laut ServiceNow wurde diese Lücke schon vor dem Update in begrenztem Umfang ausgenutzt; betroffene Kunden wurden direkt informiert. Wie viele Firmen betroffen sind und ob die Angriffe Erfolg hatten, sagt ServiceNow nicht. Gehostete Instanzen hat ServiceNow bereits aktualisiert, Kunden mit eigenen Installationen sollen das Update schnellstmöglich einspielen.",
+    "hoerfassung": "In der ServiceNow AI Platform steckte eine kritische Sicherheitslücke, die bereits ausgenutzt wurde. Viele große Firmen steuern mit dieser Plattform ihre Abläufe, auch mit K I Funktionen. Über die Lücke konnten Angreifer ohne Anmeldung eigenen Code auf der Plattform ausführen. ServiceNow hat ein Update veröffentlicht und die gehosteten Systeme bereits abgesichert. Firmen mit eigener Installation müssen das Update selbst einspielen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 18.12.2026 (nach Sicherheitshinweis von ServiceNow)",
+        "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-28T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-17-nodejs-26-json-luecke-ki-gefunden",
+    "datum": "2026-12-17",
+    "titel": "Node.js 26: Kritische Lücke in JSON.parse, mit KI-Hilfe gefunden",
+    "titelLang": "Node.js 26: Kritische Lücke in JSON.parse, mit KI-Hilfe gefunden",
+    "text": "Das Node.js-Projekt hat am 17. Dezember 2026 eine kritische Lücke in der Funktion JSON.parse() geschlossen (CVE-2026-143945). Betroffen sind alle Versionen von Node.js 26 vor 26.15.1 sowie frühe Testversionen von Node.js 27, Node.js 22 und 24 sind nicht betroffen. Wer speziell verschachteltes, fehlerhaftes JSON an eine Anwendung schickt, kann sie ohne Anmeldung zum Absturz bringen. Das Sicherheitsteam von Node.js konnte einen gemeldeten Angriff nachstellen, der unter bestimmten Bedingungen sogar eigenen Code auf dem Server ausführte. Gemeldet wurde die Lücke von Tyler Nighswander zusammen mit Claude und Anthropic Research. Laut The Hacker News waren zum Zeitpunkt der Meldung keine Angriffe bekannt.",
+    "hoerfassung": "Das Node.js-Projekt hat eine kritische Sicherheitslücke in Node.js Version 26 geschlossen. Node.js ist eine weit verbreitete Grundlage für Webanwendungen und Server. Mit speziell gebauten Daten konnten Angreifer betroffene Anwendungen ohne Anmeldung zum Absturz bringen. Unter bestimmten Bedingungen war sogar das Ausführen von fremdem Code auf dem Server möglich. Gefunden wurde die Lücke mit Hilfe künstlicher Intelligenz. Angriffe sind bisher nicht bekannt.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Node.js-Projekt, 17.12.2026",
+        "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+      }
+    ],
+    "eingeplant": "2026-12-23T09:11:04+01:00",
+    "veroeffentlicht": "2026-12-29T05:00:00+01:00"
   }
 ]
