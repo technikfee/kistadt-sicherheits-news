@@ -1178,5 +1178,158 @@
     ],
     "eingeplant": "2026-12-23T09:11:04+01:00",
     "veroeffentlicht": "2026-12-29T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-29-bytedance-ui-tars-luecke-ausgenutzt",
+    "datum": "2026-12-29",
+    "titel": "ByteDance UI-TARS: Lücke mit Höchstwert in KI-Agent wird ausgenutzt",
+    "titelLang": "ByteDance UI-TARS: Lücke mit Höchstwert in KI-Agent wird ausgenutzt",
+    "text": "In UI-TARS, einem freien KI-Agenten-Projekt von ByteDance, steckt die Lücke CVE-2026-81735 mit dem Höchstwert 10,0. Die mitgelieferten MCP-Server, über die der Agent Werkzeuge ansteuert, verlangen im HTTP-Modus keine Anmeldung und sind über alle Netzwerkanschlüsse erreichbar, so können Angreifer Befehle auf dem Rechner ausführen. Die Sicherheitsfirma VulnCheck führt die Lücke als ausgenutzt. ByteDance hat den Fehler zwar im Quellcode auf GitHub behoben, die Pakete auf npm wurden aber nie aktualisiert, das Projekt ist seit 9. November archiviert. Die Pakete mcp-http-server, @agent-infra/mcp-server-commands und @agent-infra/mcp-server-filesystem gelten weiter als verwundbar, die beiden Agent-Infra-Server wurden seit August zusammen rund 24.000 Mal heruntergeladen.",
+    "hoerfassung": "In UI-TARS, einem freien KI-Agenten des Konzerns ByteDance, steckt eine Lücke mit dem höchsten Schweregrad. Angreifer können darüber ohne Anmeldung Befehle auf fremden Rechnern ausführen. Die Sicherheitsfirma VulnCheck meldet, dass die Lücke bereits ausgenutzt wird. Der Fehler wurde zwar im Quellcode behoben, die Pakete zum Herunterladen sind aber noch verwundbar, weil das Projekt nicht mehr gepflegt wird. Betroffen ist vor allem, wer diesen Agenten in der Softwareentwicklung einsetzt.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 29.12.2026",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2026-12-30T08:11:06+01:00"
+  },
+  {
+    "id": "2026-12-29-claude-desktop-versteckter-geraetetest",
+    "datum": "2026-12-29",
+    "titel": "Claude Desktop: Versteckter Test erfasste Gerätedaten, Anthropic löscht sie",
+    "titelLang": "Claude Desktop: Versteckter Test erfasste Gerätedaten, Anthropic löscht sie",
+    "text": "Anthropic hat in der Computer-App Claude Desktop vom 15. bis 27. Dezember ohne Ankündigung einen Test gegen Betrug laufen lassen. Er erreichte weniger als 10 Prozent der Konten mit Free-, Pro-, Max- und Ultra-Plänen, Team-, Enterprise- und API-Konten sowie Claude Code im Terminal waren laut Anthropic nicht betroffen. Je nach Gerät wurden unter anderem Geräte-IDs und Seriennummern als unkenntlich gemachte Prüfwerte, Hardware-Angaben, Antivirenstatus, Festplattenverschlüsselung, VPN- oder Proxy-Nutzung und Region erfasst. Chats, Dokumente und Eingaben wurden laut Anthropic nicht erhoben. Der Test ist abgeschaltet, die Daten werden gelöscht, außer wo das Gesetz eine Aufbewahrung verlangt. Auch die Handy-Apps enthielten Code für einen ähnlichen Test, der deaktiviert ist.",
+    "hoerfassung": "Anthropic, der Anbieter der KI Claude, hat in seiner Computer-App Claude Desktop ohne Ankündigung einen Test gegen Betrug laufen lassen. Vom 15. bis 27. Dezember wurden bei weniger als zehn Prozent der privaten Konten Gerätedaten erfasst, etwa Seriennummern, der Status des Virenschutzes und die Nutzung von VPN-Verbindungen. Chats und Dokumente wurden laut Anthropic nicht gelesen. Der Test ist abgeschaltet und die Daten werden gelöscht. Auch die Handy-Apps enthielten ähnlichen Code, der inzwischen deaktiviert ist.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Anthropic, 29.12.2026",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2026-12-30T08:11:05+01:00"
+  },
+  {
+    "id": "2026-12-29-google-gemini-4-code-gestohlen",
+    "datum": "2026-12-29",
+    "titel": "Google: Angreifer stahlen Code von zwei Gemini-4-Modellen",
+    "titelLang": "Google: Angreifer stahlen Code von zwei Gemini-4-Modellen",
+    "text": "Google meldet einen Einbruch in eine eigenständige Cloud-Testumgebung, in der Gemini-Modelle laufen. Am 24. und 25. Dezember 2026 hat ein unbekannter Angreifer dort Kopien von Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon abgezogen. Den Zugang verschaffte er sich über eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters. Laut Google gibt es keine Hinweise auf Zugriff auf Kunden-, Nutzer- oder Trainingsdaten, auf Manipulation der Modelle oder auf Beteiligung von Insidern. Der Zugang wurde gesperrt, Google arbeitet mit Strafverfolgungsbehörden zusammen.",
+    "hoerfassung": "Google meldet einen Einbruch in eine Testumgebung für seine KI Gemini. Über Weihnachten, am 24. und 25. Dezember, hat ein unbekannter Angreifer dort Code von zwei Gemini-Modellen der vierten Generation kopiert. Der Einstieg gelang über eine Schwachstelle bei den Zugangsdaten eines Mitarbeiters. Laut Google gibt es keine Hinweise, dass Kunden-, Nutzer- oder Trainingsdaten betroffen sind. Der Fall zeigt, dass selbst große KI-Anbieter über einen einzelnen Zugang angreifbar sind.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Google, 29.12.2026",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2026-12-30T08:11:04+01:00"
+  },
+  {
+    "id": "2026-12-28-adalflow-pypi-hintertuer-ki-schluessel",
+    "datum": "2026-12-28",
+    "titel": "AdalFlow: Neun verseuchte Versionen stehlen KI-Schlüssel",
+    "titelLang": "AdalFlow: Neun verseuchte Versionen stehlen KI-Schlüssel",
+    "text": "Angreifer haben am 24. Dezember neun manipulierte Versionen der Python-Bibliothek AdalFlow im Paketverzeichnis PyPI veröffentlicht. AdalFlow wird genutzt, um Prompts für KI-Sprachmodelle automatisch zu verbessern. Betroffen sind die Versionen 1.1.5 bis 1.1.13 sowie die Zusatzpakete adalflow-runtime und adalflow-common, die letzte saubere Version ist 1.1.4. Die Schadsoftware sammelt beim Laden unter anderem Schlüssel für OpenAI, Anthropic und Gemini, Cloud-Zugänge, SSH-Schlüssel, Browser-Passwörter und Krypto-Wallets und schickt sie an die Angreifer. Entdeckt hat das die Sicherheitsfirma StepSecurity, das Paket wurde auf PyPI gesperrt.",
+    "hoerfassung": "In der Programm-Bibliothek AdalFlow steckte eine Hintertür. AdalFlow hilft Entwicklern, Anweisungen für KI-Sprachmodelle automatisch zu verbessern. Angreifer veröffentlichten an Heiligabend neun verseuchte Versionen. Die Schadsoftware stiehlt Schlüssel für KI-Dienste, Cloud-Zugänge, Browser-Passwörter und Krypto-Geldbörsen. Entdeckt hat das die Sicherheitsfirma StepSecurity, die verseuchten Versionen wurden gesperrt.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 28.12.2026 (nach Bericht von StepSecurity)",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2026-12-31T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-28-litellm-hauptschluessel-gestohlen-millionen-budget",
+    "datum": "2026-12-28",
+    "titel": "LiteLLM: Angreifer stehlen Hauptschlüssel und erstellen KI-Zugang mit 1 Million Dollar Budget",
+    "titelLang": "LiteLLM: Angreifer stehlen Hauptschlüssel und erstellen KI-Zugang mit 1 Million Dollar Budget",
+    "text": "Sicherheitsforscher berichten über mehrere Angriffe auf Firmen, die ihre KI-Zugänge über die Software LiteLLM bündeln. Laut der Sicherheitsfirma Lupovis drang ein Angreifer bei einer türkischen Firma über die bekannte Lücke React2Shell in die Webseite ein und gelangte von dort ins Firmennetz. Dort fand er den LiteLLM-Hauptschlüssel und erstellte damit einen neuen KI-Zugang mit einem Budget von 1 Million Dollar. Ob damit tatsächlich Geld ausgegeben wurde, ist nicht bekannt. Broadcom beschreibt zusätzlich eine Kampagne im Oktober, bei der ein Angreifer gezielt nach LiteLLM- und MCP-Schnittstellen suchte, dort aber scheiterte.",
+    "hoerfassung": "Angreifer haben bei einer türkischen Firma den Hauptschlüssel für ihre KI-Zugänge gestohlen. Die Firma bündelt ihre KI-Dienste über die Software LiteLLM. Der Angreifer kam über eine bekannte Lücke in der Webseite ins Firmennetz. Mit dem gestohlenen Schlüssel erstellte er einen neuen KI-Zugang mit einem Budget von einer Million Dollar. Ob damit Geld ausgegeben wurde, ist nicht bekannt. Berichtet hat das die Sicherheitsfirma Lupovis.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 28.12.2026 (nach Berichten von Lupovis und Broadcom)",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2027-01-01T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-28-mistral-vibe-sandboxen-einbruch",
+    "datum": "2026-12-28",
+    "titel": "Mistral AI: Einbruch in Vibe-Sandboxen, Kundencode und Zugänge möglicherweise betroffen",
+    "titelLang": "Mistral AI: Einbruch in Vibe-Sandboxen, Kundencode und Zugänge möglicherweise betroffen",
+    "text": "Die französische KI-Firma Mistral AI hat bestätigt, dass ein Unbekannter Anfang November in eine begrenzte Zahl von Arbeitsumgebungen ihres Dienstes Vibe eingedrungen ist. Betroffen waren Sandboxen, die am 3. und 4. November erstellt wurden und während des Angriffs aktiv waren. Vibe umfasst den Code-Agenten Vibe Code und den Büro-Assistenten Vibe Work. In den Sandboxen konnten je nach Aufgabe Quellcode aus GitHub-Projekten, hochgeladene Dateien und Gesprächsverläufe liegen. Mistral sagt, der Zugriff sei innerhalb von Stunden gestoppt worden, kann aber nicht genau sagen, welche Daten kopiert wurden. Betroffene Kunden wurden per E-Mail gebeten, dort gespeicherte Zugangsdaten zu ersetzen.",
+    "hoerfassung": "Die französische KI-Firma Mistral AI meldet einen Einbruch in ihren Dienst Vibe. Ein Unbekannter kam Anfang November in einige Arbeitsumgebungen, in denen der KI-Assistent Aufgaben für Kunden erledigt. Dort konnten Programmcode, hochgeladene Dateien und Gesprächsverläufe liegen. Mistral sagt, der Zugriff sei nach wenigen Stunden gestoppt worden. Welche Daten genau kopiert wurden, kann die Firma nicht sagen. Betroffene Kunden sollen dort gespeicherte Zugangsdaten ersetzen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "The Hacker News, 28.12.2026",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2027-01-02T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-27-google-gemini-verbot-verschluesselung-knacken",
+    "datum": "2026-12-27",
+    "titel": "Google verbietet Gemini für Angriffe auf Verschlüsselung",
+    "titelLang": "Google verbietet Gemini für Angriffe auf Verschlüsselung",
+    "text": "Google hat seine Nutzungsregeln für generative KI geändert: Gemini darf nicht mehr genutzt werden, um verbreitete Verschlüsselungsverfahren zu knacken oder ihre Sicherheit zu schwächen. Für die neuesten Gemini-Modelle, derzeit Carbon und Neon genannt, führt Google eigene Schutzsperren ein. Erlaubt bleiben laut Google Verteidigungsarbeit wie der Umstieg auf neue, quantensichere Verschlüsselung, Sicherheitsprüfungen sowie Lernen und Forschung zur Kryptografie. Google räumt ein, dass die Sperren auch harmlose Anfragen ablehnen können, und will das verbessern. Zuvor hatten bereits Anthropic und OpenAI ähnliche Regeln eingeführt.",
+    "hoerfassung": "Google verbietet, seine KI Gemini zum Knacken von Verschlüsselung zu nutzen. Dafür hat Google seine Nutzungsregeln geändert und baut in die neuesten Gemini-Modelle eigene Sperren ein. Erlaubt bleiben Sicherheitsprüfungen, der Umstieg auf neue Verschlüsselung sowie Lernen und Forschung. Google räumt ein, dass die Sperren auch harmlose Fragen ablehnen können. Vorher hatten schon Anthropic und OpenAI ähnliche Regeln eingeführt.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Google DeepMind, 27.12.2026",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2027-01-03T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-27-singapur-polizei-ki-angriffswerkzeuge-datenlecks",
+    "datum": "2026-12-27",
+    "titel": "Singapur: Polizei macht KI-Angriffswerkzeuge für Datenlecks verantwortlich",
+    "titelLang": "Singapur: Polizei macht KI-Angriffswerkzeuge für Datenlecks verantwortlich",
+    "text": "Die Polizei von Singapur (SPF) und die Cyber-Sicherheitsbehörde CSA haben eine gemeinsame Warnung veröffentlicht: Bei der jüngsten Welle von Datenlecks in Singapur wurden KI-gestützte Angriffswerkzeuge eingesetzt, sogenannte Agentic Offensive Frameworks. Als Beispiele nennen die Behörden ARTEX, CyberStrikeAI und Cairn, im Zusammenhang mit den Angriffen wird ARTEX genannt. Solche Werkzeuge verbinden KI-Modelle mit Hacker-Programmen und erledigen Angriffsschritte automatisch, etwa das Ausprobieren von Standard- oder gestohlenen Zugangsdaten, das Suchen nach offenen Systemen und das Ausnutzen von Lücken und Fehleinstellungen. Laut Behörden fanden die Täter vor allem offen liegende Zugangsdaten und Schlüssel, falsch eingestellte Systeme und schlecht gesicherte Anwendungen und Schnittstellen. Die Täter sitzen vermutlich im Ausland, die Polizei hat mögliche Beteiligte ermittelt und ausländische Behörden um Hilfe gebeten.",
+    "hoerfassung": "Die Polizei von Singapur und die nationale Cyber-Sicherheitsbehörde Singapurs melden: Hinter einer Reihe von Datenlecks im Land stecken Angreifer mit KI-Angriffswerkzeugen. Genannt wird vor allem das Werkzeug ARTEX. Solche Programme verbinden KI mit Hacker-Werkzeugen und erledigen viele Angriffsschritte selbstständig. Sie suchten vor allem nach offen liegenden Zugangsdaten, falsch eingestellten Systemen und schlecht gesicherten Schnittstellen. Die Täter sitzen laut Polizei im Ausland, die Ermittlungen laufen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "Singapore Police Force und Cyber Security Agency of Singapore (gemeinsame Warnung), 27.12.2026",
+        "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2027-01-04T05:00:00+01:00"
+  },
+  {
+    "id": "2026-12-24-papercut-ki-generierte-angriffe",
+    "datum": "2026-12-24",
+    "titel": "PaperCut: Druckserver werden mit KI-generierten Angriffen attackiert",
+    "titelLang": "PaperCut: Druckserver werden mit KI-generierten Angriffen attackiert",
+    "text": "Der Hersteller PaperCut warnt, dass Angreifer mehrere noch nicht geschlossene Lücken in seiner Druckverwaltung PaperCut NG und MF gezielt ausnutzen. Betroffen sind Server, die aus dem Internet erreichbar sind. Laut PaperCut handelt es sich um komplexe, KI-generierte Angriffe in mehreren Stufen. Sicherheitsforscher von Anthropic haben die verdächtigen Aktivitäten entdeckt und mögliche Angriffe mit Hilfe ihrer KI im Labor nachgestellt. Die Updates 26.0.8 und 25.0.15 sollen am 29. Dezember 2026 erscheinen, für Version 24 und älter gibt es keine Korrektur. Bis dahin rät PaperCut, eingehende Verbindungen aus dem Internet zu betroffenen Servern zu sperren und nach unbekannten Admin-Konten zu suchen.",
+    "hoerfassung": "Der Hersteller PaperCut warnt vor Angriffen auf seine Druckverwaltung PaperCut NG und MF. Angreifer nutzen mehrere noch offene Lücken in Servern aus, die aus dem Internet erreichbar sind. Laut PaperCut sind die Angriffe mit künstlicher Intelligenz erstellt und laufen in mehreren Stufen ab. Entdeckt haben das Sicherheitsforscher der Firma Anthropic. Die Updates sollen erst am 29. Dezember erscheinen.",
+    "akut": false,
+    "quellen": [
+      {
+        "name": "PaperCut, 24.12.2026",
+        "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+      }
+    ],
+    "eingeplant": "2026-12-30T08:11:06+01:00",
+    "veroeffentlicht": "2027-01-05T05:00:00+01:00"
   }
 ]
